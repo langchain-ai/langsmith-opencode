@@ -5,7 +5,7 @@ overrides:
   js-yaml@^4.1.1: 4.3.2
   minimatch@>=7 <11.0.1: ^11.0.10
   toml@<5.0.1: 5.0.1
-  vite: 8.3.5
+  vite: 8.3.7
   zod@4.1.8: 4.6.7
   oxfmt>tinypool: 2.1.2
   cross-spawn@>=7.0.0 <7.1.0: ^7.1.2
